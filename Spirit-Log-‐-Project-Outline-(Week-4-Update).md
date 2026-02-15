@@ -178,3 +178,29 @@
 ### 2.) “Save Changes” button 
 
 ### 3.) “Cancel” button 
+
+------------------
+
+# Version Changelog
+
+## v1.0 - Initial Proposal of SpiritLog Application
+	- Defined concept of SpiritLog
+	- Created application screen wireframes
+	- Defined core features of applcation
+	- Identified Application target users
+	- Chose application development platform (React Native)
+	- Chose backend support (Firebase Firestore)
+
+## v.1.1 - Week 4 Project Update 
+	- Implemented core UI screens for investigation logging entries
+	- Designed input forms (text input) for investigation logging
+	- Established screen structure for easier app navigation
+	- Prepares application layout for future application screen flow integration
+	- Planned additions for next update:
+		- Design input forms (checkboxes/equipment types)
+		- Input Date/Time feature into investigation logging
+		- Develop saving/editting/deleting of investigation entries
+		- Develop application navigation flow throughout the app
+		- Develop image/video evidence storage
+		- Prepare integration of Firestore storage 
+
