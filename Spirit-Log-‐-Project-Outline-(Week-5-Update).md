@@ -222,7 +222,29 @@
 		-Begin integration of Firestore storage
 
 ## v.1.3 - Week 6 Project Update
-	-Currently in progress
+	-Added UI for Edit Investigation
+	-Added functioning “Save Changes” and “Delete Entry” buttons
+	-Added pop-up verifying if user wants to delete entry
+	-Changed titles other than Homepage title to ActionBars
+		-Added backwards navigation throughout the app with back arrows in ActionBars
+	
+	-Planned additions for next update:
+		-Add complete integration of Firestore storage
+		-Add video & audio evidence upload capabilities via phone’s files
+		-Touch up overall app UI
+
+## v.1.4 - Final Submission for Class Update (development will continue after class duration)
+	-Added full integration of FireStore storage
+	-Added unique “documentId” to each entry to ensure that correct entry is edited or deleted when selected
+	-Added video, image, and audio media upload capabilities
+		-Added an Evidence & Media section with buttons corresponding to images, videos and audio
+		-Added field for URL uploading which can be interacted with on details screen
+	-Added ProgressBars to show log saving progress of logs
+	-Added a swipe refresh feature so logs can be manually refreshed
+	-Added offline support for spirit log (for those spot/dead zone investigation areas)
+	-Changed UI of home screen to look a bit more clean
+		-Removed large add investigation button
+		-Added smaller, more clean add investigation button
 
 
 
